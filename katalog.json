@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-22T17:18:26Z",
+  "generatedAt": "2026-12-19T14:56:43Z",
   "site": "https://www.rakustudio.com.tr",
   "games": [
     {
@@ -167,7 +167,12 @@
         "%USERPROFILE%\\Downloads\\SuzySays_Full\\SuzySays_Full",
         "%USERPROFILE%\\Downloads\\SuzySays_Full",
         "%USERPROFILE%\\Desktop\\SuzySays_Full\\SuzySays_Full",
-        "%USERPROFILE%\\Desktop\\SuzySays_Full"
+        "%USERPROFILE%\\Desktop\\SuzySays_Full",
+        "%APPDATA%\\itch\\apps\\suzy-says\\SuzySays_Itch_Full",
+        "%USERPROFILE%\\Downloads\\SuzySays_Full\\SuzySays_Itch_Full",
+        "%USERPROFILE%\\Downloads\\SuzySays_Itch_Full",
+        "%USERPROFILE%\\Desktop\\SuzySays_Full\\SuzySays_Itch_Full",
+        "%USERPROFILE%\\Desktop\\SuzySays_Itch_Full"
       ],
       "install": {
         "kind": "c3-media",
